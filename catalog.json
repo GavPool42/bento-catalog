@@ -1,14 +1,15 @@
 {
   "month": "2026-12",
   "gameOfTheMonth": {
-    "raGameId": 10433,
-    "title": "Crash Bandicoot 3: Warped",
+    "raGameId": 11240,
+    "title": "Castlevania: Symphony of the Night",
     "console": "PlayStation",
     "price": 60,
     "challenge": { "achievements": 3, "bonusPts": 200 }
   },
   "deals": [
-    { "raGameId": 13444, "percentOff": 40, "from": "2026-12-01", "to": "2026-12-31" }
+    { "raGameId": 11268, "percentOff": 40, "from": "2026-12-01", "to": "2026-12-31" },
+    { "raGameId": 13444, "percentOff": 30, "from": "2026-12-01", "to": "2026-12-31" }
   ],
   "shelf": []
 }
