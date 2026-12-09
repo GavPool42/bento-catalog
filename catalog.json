@@ -5,11 +5,26 @@
     "title": "Castlevania: Symphony of the Night",
     "console": "PlayStation",
     "price": 60,
-    "challenge": { "achievements": 3, "bonusPts": 200 }
+    "challenge": {
+      "achievements": 3,
+      "bonusPts": 200
+    },
+    "description": "Explore Dracula's ever-shifting castle as Alucard. Hunt for relics, secret rooms and new forms, and grow stronger as you go, in the game that helped name a whole style of adventure.",
+    "screenshots": []
   },
   "deals": [
-    { "raGameId": 11268, "percentOff": 40, "from": "2026-12-01", "to": "2026-12-31" },
-    { "raGameId": 13444, "percentOff": 30, "from": "2026-12-01", "to": "2026-12-31" }
+    {
+      "raGameId": 11268,
+      "percentOff": 40,
+      "from": "2026-12-01",
+      "to": "2026-12-31"
+    },
+    {
+      "raGameId": 13444,
+      "percentOff": 30,
+      "from": "2026-12-01",
+      "to": "2026-12-31"
+    }
   ],
   "shelf": []
 }
